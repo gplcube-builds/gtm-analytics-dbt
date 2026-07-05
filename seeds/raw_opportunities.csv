@@ -1,0 +1,7 @@
+opp_id,lead_id,opened_date,stage,amount
+O001,L001,2026-01-10,closed_won,12000
+O002,L002,2026-01-15,closed_won,45000
+O003,L003,2026-01-22,closed_lost,110000
+O004,L005,2026-02-01,closed_won,98000
+O005,L007,2026-02-20,negotiation,38000
+O006,L010,2026-03-05,closed_won,15000

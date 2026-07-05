@@ -1,0 +1,11 @@
+lead_id,created_date,channel,company_size,status
+L001,2026-01-05,organic,smb,converted
+L002,2026-01-08,paid_search,mid_market,converted
+L003,2026-01-12,webinar,enterprise,converted
+L004,2026-01-15,organic,smb,disqualified
+L005,2026-01-20,outbound,enterprise,converted
+L006,2026-02-02,paid_search,smb,open
+L007,2026-02-10,webinar,mid_market,converted
+L008,2026-02-14,outbound,enterprise,open
+L009,2026-02-21,organic,mid_market,disqualified
+L010,2026-03-01,paid_social,smb,converted

@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: stg_leads
+    columns:
+      - name: lead_id
+        data_tests:
+          - unique
+          - not_null
+      - name: lead_status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['converted', 'disqualified', 'open']
+
+  - name: stg_opportunities
+    columns:
+      - name: opp_id
+        data_tests:
+          - unique
+          - not_null
+      - name: lead_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_leads')
+                field: lead_id
+
+  - name: stg_revenue
+    columns:
+      - name: revenue_id
+        data_tests:
+          - unique
+          - not_null
+      - name: opp_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_opportunities')
+                field: opp_id
